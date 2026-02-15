@@ -107,32 +107,75 @@
 //         System.out.print(sum);
 //     }
 // }
-import java.util.Scanner;
-class sample{
+// import java.util.Scanner;
+// class sample{
     
-    static String getmeapen(int a, Scanner scan){
+//     static String getmeapen(int a, Scanner scan){
         
-        if(a>=10)
-             return "pen";
-        else
+//         if(a>=10)
+//              return "pen";
+//         else
         
-            return "nothing";     
-        }
+//             return "nothing";     
+//         }
        
 
 
-    }
+//     }
 
-class demo{
-    public static void main(String[]arg){
-        Scanner scan =new Scanner(System.in);
-        System.out.print("enter the value");
-        int a = scan.nextInt();
+// class demo{
+//     public static void main(String[]arg){
+//         Scanner scan =new Scanner(System.in);
+//         System.out.print("enter the value");
+//         int a = scan.nextInt();
         
         
-        String str = sample.getmeapen(a,scan);
-        System.out.print(str);
+//         String str = sample.getmeapen(a,scan);
+//         System.out.print(str);
         
-    }
+//     }
     
+// }
+
+
+import java.util.Scanner;
+class sample{
+    public static void main(String[]arg){
+        Scanner scan = new Scanner(System.in);
+
+        System.out.println("enter the first string: ");
+        String str1 = scan.nextLine();
+
+        System.out.println("entr the second string: ");
+        String str2 = scan.nextLine();
+
+        System.out.println("Enter the index to find character: ");
+        int index = scan.nextInt();
+
+        if(index>=00&&index<str1.length()){
+            char ch = str1.charAt(index);
+            System.out.println("character at index "+index+ " is :"+ch);
+            }
+        else{
+            System.out.println("invalid index ");
+        }   
+        String upper = str1.toUpperCase();
+        System.out.print("the uppercase is :"+upper);
+
+        String lower = str1.toLowerCase();
+        System.out.println("the lowercase is :"+lower);
+
+        int result = str1.compareTo(str2);
+        if (result==0){
+            System.out.print("both are equal");
+
+        }
+        else if(result>0){
+        System.out.print("first is greater the sec");
+
+    }
+    else{
+        System.out.print("first is smaller then second");
+    }
+}
 }
